@@ -1,0 +1,64 @@
+; Debase is a SpIDE project
+project "Debase"
+version "1.0"
+type c
+forms 1
+kind form
+multitask 1
+init start
+file "MAIN.FRM"
+file "RECORD.FRM"
+file "DESIGN.FRM"
+file "QUERY.FRM"
+file "REPORT.FRM"
+file "CHART.FRM"
+file "ABOUT.FRM"
+file "MAIN.C"
+file "RECORD.C"
+file "DESIGN.C"
+file "ASK.C"
+file "REPORT.C"
+file "BASE.C"
+file "SQL.C"
+file "FILES.C"
+file "PORT.C"
+menu "File"
+ item "Open...\t^O" click=m_open
+ item "Save now\t^S" click=m_save
+ line
+ item "Import a table..." click=m_import
+ item "Export what is shown..." click=m_export
+ item "Send to FSheet" click=m_sheet
+ line
+ item "Report...\t^P" click=m_report
+ item "Form letter..." click=m_letter
+ line
+ item "Try with sample data" click=m_sample
+ line
+ item "Quit\t^Q" click=m_quit
+menu "Record"
+ item "New\t^N" click=m_new
+ item "In a window\t^E" click=m_record
+ item "Delete\t^D" click=m_delete
+ item "Undo\t^Z" disabled click=m_undo
+ line
+ item "Copy what is shown" click=m_copy
+ item "Paste a table" click=m_paste
+ line
+ item "Find...\t^F" click=m_find
+ item "Sort by this column\t^R" click=m_sort
+menu "Table"
+ item "New table..." click=m_table
+ item "Fields...\t^T" click=m_design
+ item "Delete it..." click=m_drop
+ line
+ item "New question...\t^U" click=m_query
+ item "Change the question...\t^G" click=m_change
+ line
+ item "Chart...\t^K" click=m_chart
+menu "Window"
+ item "Next\t^W" click=win_menu_next
+ item "Tile" click=win_menu_tile
+ item "Cascade" click=win_menu_cascade
+ line
+ item "Theme..." click=theme_choose
