@@ -929,6 +929,7 @@ int bring(const char *path, int say)
             if (base_load(path))
             {
                 name_base(path);
+                app_recent(path);
                 first_table();
                 return ntables;
             }
@@ -1119,6 +1120,7 @@ void m_open(FORM *f, CONTROL *c)
         name_base(p);
         dirty = 1;
         store_or_say();
+        app_recent(p);
         first_table();
     }
 }
